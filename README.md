@@ -4,6 +4,7 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 
 ## Structure
 
+- `sql/00_schema_and_sample_data.sql` - EMP/DEPT table create + your exact sample data
 - `sql/01_expression_alias.sql` - expressions and aliases
 - `sql/02_where_conditions.sql` - WHERE clause, logical operators, LIKE, NULL checks
 - `sql/03_aggregate_groupby_having.sql` - aggregate, GROUP BY, HAVING
@@ -21,6 +22,7 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 ## Run
 
 ```sql
+@sql/00_schema_and_sample_data.sql
 @sql/01_expression_alias.sql
 @sql/02_where_conditions.sql
 @sql/03_aggregate_groupby_having.sql
