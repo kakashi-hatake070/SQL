@@ -10,6 +10,7 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 - `sql/03_aggregate_groupby_having.sql` - aggregate, GROUP BY, HAVING
 - `sql/04_subqueries_emp.sql` - single-row subqueries on EMP
 - `sql/05_emp_dept_subqueries_and_ranked.sql` - EMP+DEPT subqueries, Nth salary/hiredate patterns
+- `sql/99_run_all.sql` - run all scripts in one shot (SQL*Plus)
 
 ## Notes
 
@@ -28,4 +29,10 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 @sql/03_aggregate_groupby_having.sql
 @sql/04_subqueries_emp.sql
 @sql/05_emp_dept_subqueries_and_ranked.sql
+```
+
+Or just run:
+
+```sql
+@sql/99_run_all.sql
 ```
