@@ -4,7 +4,7 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 
 ## Structure
 
-- `assignments/ass1` to `assignments/ass10` - 10 separate assignment folders (as requested)
+- `assignments/ass01` to `assignments/ass10` - 10 separate assignment folders in sequence (each file has Q1 to Q10)
 - `assignments/run_all_assignments.sql` - run all 10 assignment folders
 - `sql/00_schema_and_sample_data.sql` - EMP/DEPT table create + your exact sample data
 - `sql/01_expression_alias.sql` - expressions and aliases
