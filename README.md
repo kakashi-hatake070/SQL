@@ -4,6 +4,8 @@ This repository contains cleaned and corrected SQL for EMP and DEPT assignment p
 
 ## Structure
 
+- `assignments/ass1` to `assignments/ass10` - 10 separate assignment folders (as requested)
+- `assignments/run_all_assignments.sql` - run all 10 assignment folders
 - `sql/00_schema_and_sample_data.sql` - EMP/DEPT table create + your exact sample data
 - `sql/01_expression_alias.sql` - expressions and aliases
 - `sql/02_where_conditions.sql` - WHERE clause, logical operators, LIKE, NULL checks
@@ -35,4 +37,10 @@ Or just run:
 
 ```sql
 @sql/99_run_all.sql
+```
+
+For folder-wise assignment run:
+
+```sql
+@assignments/run_all_assignments.sql
 ```
